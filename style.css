@@ -1,0 +1,31 @@
+body {
+    font-family: sans-serif;
+}
+header{
+    background-color: aqua;
+}
+h1{
+    background-color: aquamarine;
+    color: azure;
+}
+footer{
+    background-color: azure;
+    color: aqua;
+}
+nav{
+    background-color: bisque;
+    color: antiquewhite;
+}
+option{
+    background-color: bisque;
+    color: antiquewhite;
+}
+.ETOR{
+    border: 3px solid red;
+    border-radius: 10px;
+    padding: 10px;
+}
+.tanos{
+  border: 1px solid blue;
+  border: 9px;  
+}
